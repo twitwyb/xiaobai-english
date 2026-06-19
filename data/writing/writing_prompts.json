@@ -1,0 +1,139 @@
+[
+  {
+    "id": "write-cet4-001",
+    "level": "CET4",
+    "title": "My English Study Plan",
+    "prompt": "Write a short paragraph about your English study plan. You may include vocabulary, listening, reading and writing practice.",
+    "tips": [
+      "开头说明目标：I want to pass CET-4.",
+      "中间写每天做什么：I will learn 20 words and read one passage every day.",
+      "结尾写坚持：I believe small steps can bring progress."
+    ]
+  },
+  {
+    "id": "write-cet4-002",
+    "level": "CET4",
+    "title": "My Favorite Season",
+    "prompt": "Write a short paragraph about your favorite season. Explain why you like it and what you usually do during that season.",
+    "tips": [
+      "开头点明季节：My favorite season is spring.",
+      "描述特点和活动：The weather is warm and flowers start to bloom. I like to go hiking with my friends.",
+      "结尾总结：Spring always makes me feel happy and energetic."
+    ]
+  },
+  {
+    "id": "write-cet4-003",
+    "level": "CET4",
+    "title": "A Useful App",
+    "prompt": "Write about a mobile application that you find useful. Describe what it does and why you recommend it.",
+    "tips": [
+      "开头介绍应用：I often use an app called XXX.",
+      "说明功能：It helps me learn new words and practice listening.",
+      "结尾推荐：I think it is very helpful for students."
+    ]
+  },
+  {
+    "id": "write-cet4-004",
+    "level": "CET4",
+    "title": "My Best Friend",
+    "prompt": "Write a short passage about your best friend. Include how you met and what you like about him or her.",
+    "tips": [
+      "开头介绍人物：My best friend is Li Ming.",
+      "描述相识过程：We met in high school and have been friends for five years.",
+      "说明喜欢的原因：He is kind and always helps me when I am in trouble."
+    ]
+  },
+  {
+    "id": "write-cet4-005",
+    "level": "CET4",
+    "title": "A Memorable Trip",
+    "prompt": "Write about a trip that you remember well. Where did you go and what made it special?",
+    "tips": [
+      "开头交代时间和地点：Last summer, I went to Beijing with my family.",
+      "描述经历：We visited the Great Wall and the Forbidden City.",
+      "结尾表达感受：It was an unforgettable experience."
+    ]
+  },
+  {
+    "id": "write-cet4-006",
+    "level": "CET4",
+    "title": "How to Stay Healthy",
+    "prompt": "Write a short paragraph giving advice on how to stay healthy as a student.",
+    "tips": [
+      "开头提出主题：Staying healthy is important for students.",
+      "给出建议：We should eat breakfast, exercise regularly and get enough sleep.",
+      "结尾强调：A healthy body helps us study better."
+    ]
+  },
+  {
+    "id": "write-cet6-001",
+    "level": "CET6",
+    "title": "The Value of Lifelong Learning",
+    "prompt": "Write an essay about the value of lifelong learning in modern society.",
+    "tips": [
+      "先提出观点：Lifelong learning is essential in modern society.",
+      "用两个理由支撑：career development and personal growth.",
+      "结尾回扣主题：Learning keeps people open-minded and competitive."
+    ]
+  },
+  {
+    "id": "write-cet6-002",
+    "level": "CET6",
+    "title": "Social Media and Relationships",
+    "prompt": "Discuss how social media affects personal relationships. Consider both positive and negative effects.",
+    "tips": [
+      "开头引入话题：Social media has changed how people communicate.",
+      "正面影响：It helps people stay connected with distant friends.",
+      "负面影响：However, it may reduce face-to-face interaction.",
+      "结尾平衡观点：We should use social media wisely."
+    ]
+  },
+  {
+    "id": "write-cet6-003",
+    "level": "CET6",
+    "title": "The Importance of Critical Thinking",
+    "prompt": "Write an essay explaining why critical thinking is important in the age of information overload.",
+    "tips": [
+      "开头描述现象：We live in an age of information overload.",
+      "解释批判性思维的重要性：Critical thinking helps us distinguish facts from opinions.",
+      "举例说明：For example, we should verify news before sharing it.",
+      "结尾总结：Developing critical thinking skills is essential for making good decisions."
+    ]
+  },
+  {
+    "id": "write-cet6-004",
+    "level": "CET6",
+    "title": "Work-Life Balance",
+    "prompt": "Discuss the challenges of maintaining a healthy work-life balance and suggest possible solutions.",
+    "tips": [
+      "开头提出问题：Many people struggle to balance work and personal life.",
+      "分析原因：Long working hours and constant connectivity make it difficult.",
+      "提出解决方案：Setting boundaries and prioritizing health can help.",
+      "结尾强调：A balanced life leads to greater happiness and productivity."
+    ]
+  },
+  {
+    "id": "write-cet6-005",
+    "level": "CET6",
+    "title": "The Role of Technology in Education",
+    "prompt": "Write about how technology has transformed education and discuss potential challenges.",
+    "tips": [
+      "开头描述变化：Technology has revolutionized the way we learn.",
+      "正面影响：Online courses and digital tools make learning more accessible.",
+      "挑战：Not all students have equal access to technology.",
+      "结尾展望：The key is to use technology as a complement to traditional teaching."
+    ]
+  },
+  {
+    "id": "write-cet6-006",
+    "level": "CET6",
+    "title": "Environmental Responsibility",
+    "prompt": "Write an essay about individual responsibility in protecting the environment.",
+    "tips": [
+      "开头引入话题：Environmental protection is everyone's responsibility.",
+      "具体行动：We can reduce waste, save energy and use public transportation.",
+      "强调个人力量：Small actions by many people can create big changes.",
+      "结尾呼吁：Let us all do our part to protect the planet."
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (user data, don't track)
+data/english_learning.db
+data/english_learning.db-shm
+data/english_learning.db-wal
+data/*.bak
+
+# Large intermediate files (data pipeline artifacts)
+ecdict.csv
+ecdict_full.csv
+tmp_*.json
+*.bak
+
+# Intermediate vocabulary processing files
+cet4_*.json
+cet6_*.json
+gh_*.json
+*_words.json
+*r_cet4*.json
+o_words.json
+r_s_vocab.json
+s_words.json
+vocab_s.json
+cet4_mahavivo.txt
+
+# Data pipeline scripts (not part of the app)
+merge_vocab.py
+enrich_vocab.py
+
+# Claude
+.claude/

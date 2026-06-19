@@ -1,0 +1,101 @@
+[
+  {
+    "id": "read-cet4-001",
+    "title": "Why Review Matters",
+    "level": "CET4",
+    "passage": "Many students spend a lot of time learning new words, but they forget to review old ones. Memory works better when information appears many times over several days. A short review after one day, three days and one week can help learners remember more words with less pressure. For beginners, a simple review plan is often more useful than a very long word list.",
+    "question": "What is the main idea of the passage?",
+    "options": ["Review helps learners remember better", "Long word lists are always best", "Beginners should avoid vocabulary", "Memory does not need practice"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet4-002",
+    "title": "Healthy Eating Habits",
+    "level": "CET4",
+    "passage": "Eating breakfast is important for students. A good breakfast gives the brain energy to focus in class. Studies show that students who eat breakfast regularly get better grades than those who skip it. A simple meal like bread, milk and fruit is enough. You do not need to spend a lot of time or money on breakfast.",
+    "question": "According to the passage, why is breakfast important?",
+    "options": ["It gives the brain energy to focus", "It helps students lose weight", "It saves money on lunch", "It makes students more popular"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet4-003",
+    "title": "The Benefits of Exercise",
+    "level": "CET4",
+    "passage": "Regular exercise is not only good for the body but also for the mind. When people exercise, their brains release chemicals that make them feel happier and less stressed. Even a short walk of thirty minutes can improve mood and concentration. Students who exercise regularly often perform better in exams because they can focus more easily.",
+    "question": "What happens when people exercise?",
+    "options": ["Their brains release chemicals that improve mood", "They become more tired and stressed", "Their memory becomes worse", "They can only focus on physical activities"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet4-004",
+    "title": "Using a Dictionary",
+    "level": "CET4",
+    "passage": "A dictionary is one of the most useful tools for learning English. When you meet a new word, try to guess its meaning from the context first. Then check the dictionary to see if you were right. This method helps you remember the word better than simply looking it up right away. Also, pay attention to the example sentences in the dictionary.",
+    "question": "What does the passage suggest about using a dictionary?",
+    "options": ["Guess the meaning before looking it up", "Always look up words immediately", "Never use a dictionary", "Only use dictionaries for difficult words"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet4-005",
+    "title": "Time Management",
+    "level": "CET4",
+    "passage": "Good time management is a skill that every student should learn. One effective method is to make a to-do list at the beginning of each day. Write down the most important tasks first and complete them before moving to less urgent ones. Avoid spending too much time on social media during study hours. Even small improvements in time management can lead to better academic results.",
+    "question": "What is an effective time management method?",
+    "options": ["Making a daily to-do list", "Studying without any breaks", "Spending more time on social media", "Doing easy tasks first"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet4-006",
+    "title": "Learning from Mistakes",
+    "level": "CET4",
+    "passage": "Everyone makes mistakes when learning a new language. The important thing is not to be afraid of them. When you make a mistake in English, try to understand why it happened and learn from it. Keep a notebook of your common errors and review it regularly. Over time, you will make fewer mistakes and become more confident in using English.",
+    "question": "What should you do when you make a mistake?",
+    "options": ["Understand why and learn from it", "Give up learning English", "Ignore the mistake completely", "Only study grammar rules"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet6-001",
+    "title": "Online Learning",
+    "level": "CET6",
+    "passage": "Online learning has changed the way students prepare for exams. It provides flexible access to courses, dictionaries and practice tests. However, flexibility can also become a problem. Without a clear schedule, learners may spend much time collecting materials but little time using them. The key is not to own more resources, but to complete a small number of useful tasks every day.",
+    "question": "According to the passage, what is the key to online learning?",
+    "options": ["Completing useful tasks consistently", "Collecting as many materials as possible", "Studying without any schedule", "Avoiding online dictionaries"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet6-002",
+    "title": "The Power of Reading",
+    "level": "CET6",
+    "passage": "Reading extensively is one of the most effective ways to improve language skills. When learners read books, articles and news in English, they naturally encounter new vocabulary and grammar patterns in context. Unlike memorizing word lists, reading provides real examples of how language is used. Research shows that students who read for at least thirty minutes a day make significantly faster progress in vocabulary acquisition.",
+    "question": "Why is reading extensively effective for language learning?",
+    "options": ["It provides real examples of language use", "It eliminates the need for grammar study", "It only helps with vocabulary", "It is faster than any other method"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet6-003",
+    "title": "Cultural Differences in Communication",
+    "level": "CET6",
+    "passage": "Communication styles vary significantly across cultures. In some cultures, people prefer direct communication and say exactly what they mean. In others, indirect communication is more common, and people use hints or suggestions instead of clear statements. Understanding these differences is important for international business and academic cooperation. Misunderstandings often occur not because of language barriers, but because of different communication expectations.",
+    "question": "According to the passage, what often causes misunderstandings?",
+    "options": ["Different communication expectations", "Language barriers only", "Using too many technical words", "Speaking too quickly"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet6-004",
+    "title": "The Future of Work",
+    "level": "CET6",
+    "passage": "The nature of work is changing rapidly due to technological advancement. Many routine jobs are being automated, while demand for creative and analytical skills is growing. Experts suggest that the most valuable workers in the future will be those who can adapt quickly, think critically, and collaborate effectively with others. Continuous learning and skill development will become essential for career success.",
+    "question": "What kind of workers will be most valuable in the future?",
+    "options": ["Those who can adapt and think critically", "Those who can do routine tasks quickly", "Those who work alone without collaboration", "Those who avoid learning new skills"],
+    "answer": 0
+  },
+  {
+    "id": "read-cet6-005",
+    "title": "Sleep and Memory",
+    "level": "CET6",
+    "passage": "Scientists have discovered that sleep plays a crucial role in memory consolidation. During deep sleep, the brain processes information gathered during the day and transfers it from short-term to long-term memory. Students who get adequate sleep after studying retain information better than those who stay up all night. This finding challenges the common belief that studying longer always leads to better results.",
+    "question": "What happens during deep sleep?",
+    "options": ["The brain transfers information to long-term memory", "The brain deletes all learned information", "The brain stops processing information", "The brain only processes visual information"],
+    "answer": 0
+  }
+]

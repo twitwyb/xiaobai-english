@@ -1,0 +1,110 @@
+[
+  {
+    "id": "listen-cet4-001",
+    "title": "Campus Library",
+    "level": "CET4",
+    "script": "W: Excuse me, could you tell me where the reading room is? M: Sure. It is on the second floor, next to the computer center. W: Thank you. I need a quiet place to prepare for my English test. M: Then you will like it. It is open until ten tonight.",
+    "question": "Where is the reading room?",
+    "options": ["On the second floor", "Near the dining hall", "Behind the dormitory", "In the sports center"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-002",
+    "title": "Study Plan",
+    "level": "CET4",
+    "script": "M: I failed the vocabulary quiz again. W: Maybe you should review fewer words each day but review them more often. M: That sounds easier. I will start with twenty words a day. W: Good idea. Remember to use them in sentences.",
+    "question": "What does the woman suggest?",
+    "options": ["Review fewer words more often", "Stop taking vocabulary quizzes", "Read only long articles", "Memorize one hundred words a day"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-003",
+    "title": "Weather Forecast",
+    "level": "CET4",
+    "script": "M: What is the weather like today? W: It is sunny in the morning, but it will rain in the afternoon. You should bring an umbrella if you go out later. M: Thanks for the warning. I will take my raincoat instead.",
+    "question": "What will the weather be like in the afternoon?",
+    "options": ["It will rain", "It will be sunny", "It will snow", "It will be windy"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-004",
+    "title": "At the Restaurant",
+    "level": "CET4",
+    "script": "W: Welcome to our restaurant. Here is the menu. M: Thank you. I would like a bowl of noodle soup and some vegetables. W: Would you like anything to drink? M: Just a glass of water, please.",
+    "question": "What does the man want to drink?",
+    "options": ["A glass of water", "A cup of tea", "A bottle of juice", "A cup of coffee"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-005",
+    "title": "Bus Schedule",
+    "level": "CET4",
+    "script": "W: Excuse me, when does the next bus to the city center leave? M: The bus leaves every thirty minutes. The last one left ten minutes ago. W: So I have to wait twenty minutes? M: Yes, or you can take the subway. The station is just around the corner.",
+    "question": "How often does the bus leave?",
+    "options": ["Every thirty minutes", "Every twenty minutes", "Every hour", "Every fifteen minutes"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-006",
+    "title": "Doctor Visit",
+    "level": "CET4",
+    "script": "M: Good morning, doctor. I have had a headache for three days. W: Do you have a fever? M: No, just the headache. I have been studying very late every night. W: You need more rest. Try to sleep at least seven hours a day.",
+    "question": "What does the doctor suggest?",
+    "options": ["Get more rest", "Take some medicine", "Do more exercise", "Eat more food"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-007",
+    "title": "Shopping",
+    "level": "CET4",
+    "script": "W: How much is this blue shirt? M: It is eighty yuan. But we have a sale today. You can get twenty percent off. W: That is a good deal. I will take it. Do you accept credit cards? M: Yes, we do.",
+    "question": "How much will the woman pay for the shirt?",
+    "options": ["Sixty-four yuan", "Eighty yuan", "Sixty yuan", "One hundred yuan"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet4-008",
+    "title": "Weekend Plans",
+    "level": "CET4",
+    "script": "M: What are you going to do this weekend? W: I plan to go hiking with my friends on Saturday. On Sunday, I will stay at home and prepare for the exam. M: That sounds like a balanced plan. Can I join you on Saturday? W: Of course. We will meet at the school gate at eight in the morning.",
+    "question": "When will they go hiking?",
+    "options": ["On Saturday morning", "On Sunday morning", "On Saturday afternoon", "On Sunday afternoon"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet6-001",
+    "title": "Job Interview",
+    "level": "CET6",
+    "script": "W: Thank you for coming in today. Can you tell me about your previous work experience? M: I worked as a teaching assistant for two years at a university. I helped students with their English writing and speaking skills. W: That is impressive. Why did you leave that position? M: I wanted to find a role where I could have more direct impact on curriculum design.",
+    "question": "Why did the man leave his previous job?",
+    "options": ["He wanted more involvement in curriculum design", "He was fired from the position", "He did not like working with students", "The salary was too low"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet6-002",
+    "title": "Technology and Education",
+    "level": "CET6",
+    "script": "M: I read an article about how artificial intelligence is changing education. W: Yes, AI can personalize learning for each student. It can identify weak areas and suggest targeted practice. M: But some people worry that students will become too dependent on technology. W: That is a valid concern. Technology should be a tool, not a replacement for critical thinking.",
+    "question": "What concern do some people have about AI in education?",
+    "options": ["Students may become too dependent on technology", "AI cannot personalize learning", "AI is too expensive for schools", "Teachers will lose their jobs completely"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet6-003",
+    "title": "Environmental Protection",
+    "level": "CET6",
+    "script": "W: Have you noticed that more people are using reusable bags these days? M: Yes, many cities have banned single-use plastic bags. It is a good step for the environment. W: I agree. Small changes in daily habits can make a big difference. M: Exactly. If everyone does a little, the impact can be significant.",
+    "question": "What change has happened in many cities?",
+    "options": ["Banning single-use plastic bags", "Using more plastic bags", "Closing all supermarkets", "Increasing bag prices"],
+    "answer": 0
+  },
+  {
+    "id": "listen-cet6-004",
+    "title": "University Lecture",
+    "level": "CET6",
+    "script": "Professor: Today we will discuss the impact of social media on communication. While platforms like WeChat and Twitter make it easier to stay connected, they also change how we express our ideas. Research shows that people tend to use shorter sentences and more images online. This shift affects both personal relationships and professional communication.",
+    "question": "According to the professor, how does social media affect communication?",
+    "options": ["People use shorter sentences and more images", "People write longer and more detailed messages", "People stop communicating altogether", "People only use voice messages"],
+    "answer": 0
+  }
+]

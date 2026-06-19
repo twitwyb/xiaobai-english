@@ -1,0 +1,97 @@
+[
+  {
+    "id": "mock-001",
+    "title": "小白入门模拟卷（CET4）",
+    "level": "CET4",
+    "listening": {
+      "question": "What should the man do to improve vocabulary?",
+      "options": ["Review words regularly", "Avoid example sentences", "Study only before exams", "Stop reading"],
+      "answer": 0
+    },
+    "reading": {
+      "passage": "A good study plan should be realistic. If a student studies for ten hours on Monday but gives up for the rest of the week, the result is usually poor. It is better to study for a shorter time every day.",
+      "question": "What kind of plan does the passage support?",
+      "options": ["A realistic daily plan", "A plan with no review", "A one-day plan", "A plan only for grammar"],
+      "answer": 0
+    },
+    "writing": {
+      "prompt": "Write three sentences about how you will prepare for CET-4."
+    }
+  },
+  {
+    "id": "mock-002",
+    "title": "日常交流模拟卷（CET4）",
+    "level": "CET4",
+    "listening": {
+      "question": "Where does the conversation most likely take place?",
+      "options": ["At a library", "At a restaurant", "At a hospital", "At a bank"],
+      "answer": 0
+    },
+    "reading": {
+      "passage": "Libraries are important places for students. They provide a quiet environment for study and offer access to books, computers and online resources. Many libraries also organize workshops and reading groups to help students improve their skills.",
+      "question": "What do libraries provide for students?",
+      "options": ["A quiet environment and learning resources", "Only entertainment materials", "Free food and drinks", "Job placement services"],
+      "answer": 0
+    },
+    "writing": {
+      "prompt": "Describe your favorite place to study. Explain why you like studying there."
+    }
+  },
+  {
+    "id": "mock-003",
+    "title": "四级综合模拟卷（CET4）",
+    "level": "CET4",
+    "listening": {
+      "question": "What is the woman going to do this weekend?",
+      "options": ["Prepare for an exam", "Go on a trip", "Visit her parents", "Attend a party"],
+      "answer": 0
+    },
+    "reading": {
+      "passage": "Sleep is very important for students. Research shows that students who sleep at least seven hours a night perform better on exams. Lack of sleep can affect memory, concentration and mood. Students should avoid staying up too late studying.",
+      "question": "According to the passage, what affects memory and concentration?",
+      "options": ["Lack of sleep", "Too much exercise", "Eating breakfast", "Reading books"],
+      "answer": 0
+    },
+    "writing": {
+      "prompt": "Write a short paragraph about why sleep is important for students."
+    }
+  },
+  {
+    "id": "mock-004",
+    "title": "六级入门模拟卷（CET6）",
+    "level": "CET6",
+    "listening": {
+      "question": "What is the main topic of the lecture?",
+      "options": ["The impact of technology on education", "The history of universities", "How to write a research paper", "The benefits of physical exercise"],
+      "answer": 0
+    },
+    "reading": {
+      "passage": "Critical thinking is the ability to analyze information objectively and make a reasoned judgment. It involves questioning assumptions, evaluating evidence and considering different perspectives. In the age of social media, where misinformation spreads quickly, critical thinking has become more important than ever.",
+      "question": "Why is critical thinking important in the age of social media?",
+      "options": ["Because misinformation spreads quickly", "Because social media is always reliable", "Because people should not think independently", "Because critical thinking is no longer needed"],
+      "answer": 0
+    },
+    "writing": {
+      "prompt": "Discuss the importance of critical thinking in modern education. Provide specific examples."
+    }
+  },
+  {
+    "id": "mock-005",
+    "title": "六级综合模拟卷（CET6）",
+    "level": "CET6",
+    "listening": {
+      "question": "What does the speaker recommend for career development?",
+      "options": ["Continuous learning and skill development", "Changing jobs frequently", "Only focusing on technical skills", "Avoiding teamwork"],
+      "answer": 0
+    },
+    "reading": {
+      "passage": "Globalization has created both opportunities and challenges for workers. While it has opened up new markets and career paths, it has also increased competition. Workers who can adapt to change, communicate across cultures, and continuously update their skills are more likely to succeed in the global economy.",
+      "question": "What kind of workers are more likely to succeed in the global economy?",
+      "options": ["Those who can adapt and update their skills", "Those who only speak one language", "Those who avoid change", "Those who work only in their home country"],
+      "answer": 0
+    },
+    "writing": {
+      "prompt": "Write about the challenges and opportunities that globalization brings to young professionals."
+    }
+  }
+]
